@@ -1,15 +1,7 @@
 <p align="center">
   <h1 align="center">🎬 Prompt-to-Video</h1>
   <p align="center">
-    <strong>Transform text prompts into stunning animated videos using AI-powered Manim animations</strong>
-  </p>
-  <p align="center">
-    <a href="#features">Features</a> •
-    <a href="#demo">Demo</a> •
-    <a href="#installation">Installation</a> •
-    <a href="#usage">Usage</a> •
-    <a href="#architecture">Architecture</a>
-  </p>
+    <strong>Transform text prompts into stunning animated videos using AI-powered Manim animations
 </p>
 
 ---
