@@ -162,58 +162,8 @@ The code generator supports these animation types:
 - **Fade** — Smooth fade between scenes
 - **Dissolve** — Cross-dissolve effect
 
-## 🛠️ Troubleshooting
 
-<details>
-<summary><strong>Manim not found</strong></summary>
 
-Ensure Manim is properly installed:
-```bash
-pip install manim
-manim --version
-```
-</details>
-
-<details>
-<summary><strong>FFmpeg not found</strong></summary>
-
-Verify FFmpeg is in your PATH:
-```bash
-ffmpeg -version
-```
-If not found, install it using your system's package manager.
-</details>
-
-<details>
-<summary><strong>LaTeX errors in math animations</strong></summary>
-
-Install a LaTeX distribution:
-- **Ubuntu**: `sudo apt install texlive-full`
-- **macOS**: `brew install --cask mactex`
-- **Windows**: Install [MiKTeX](https://miktex.org/)
-</details>
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgements
-
-- [Manim Community](https://www.manim.community/) — The powerful animation engine
-- [Streamlit](https://streamlit.io/) — The beautiful web framework
-- [FFmpeg](https://ffmpeg.org/) — Video processing backbone
-
----
 
 <p align="center">
   Made with ❤️ for creative educators and content creators
